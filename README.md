@@ -105,6 +105,7 @@ Below is a visualization of sentiment distribution generated from the analysis:
 
 > The graph represents the proportion of positive, negative, and neutral sentiments extracted from election-related tweets.
 
+
 ```
 results/output.png
 ```
